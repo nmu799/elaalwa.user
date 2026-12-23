@@ -2431,5 +2431,58 @@ document.addEventListener("DOMContentLoaded", () => {
   }, 100);
 });
 </script>
+  <!-- ===== PAID SUBSCRIPTIONS + PAID AD ===== -->
+<style>
+  .plans summary{cursor:pointer;font-weight:800;font-size:18px;color:var(--green)}
+  .plans summary::marker{color:var(--orange)}
+  .plans ul{list-style:none;margin-top:14px}
+  .plans li{display:flex;justify-content:space-between;gap:12px;padding:12px 14px;margin-top:8px;
+    border:1px solid var(--border);border-radius:var(--radius-md);background:var(--green-tint)}
+  .plans li strong{color:var(--orange);font-size:17px}
+  .wa{display:block;margin-top:14px;padding:14px;border-radius:14px;background:var(--green);
+    color:#fff;text-align:center;font-weight:800;text-decoration:none}
+  .paid-ad{position:fixed;right:12px;top:50%;transform:translateY(-50%);z-index:20;width:160px;
+    background:#fff;border:2px solid var(--orange);border-radius:14px;overflow:hidden;
+    box-shadow:var(--shadow-card);text-align:center;text-decoration:none}
+  .paid-ad[hidden]{display:none}
+  .paid-ad img{display:block;width:100%;height:auto}
+  .paid-ad span{display:block;font-size:11px;font-weight:800;color:var(--orange)}
+  @media (max-width:1339px){.paid-ad{width:88px;top:auto;bottom:16px;transform:none}}
+</style>
+
+<details id="plans" class="card plans" dir="ltr" lang="en">
+  <summary>Paid Subscriptions</summary>
+  <ul>
+    <li><span>Daily · All areas of Iraq</span><strong>$25</strong></li>
+    <li><span>Weekly · All areas of Iraq</span><strong>$100</strong></li>
+    <li><span>Monthly · All areas of Iraq</span><strong>$500</strong></li>
+  </ul>
+  <a class="wa" target="_blank" rel="noopener"
+     href="https://wa.me/9647813130254?text=I%20want%20a%20paid%20subscription">Subscribe on WhatsApp</a>
+</details>
+
+<a id="paidAd" class="paid-ad" target="_blank" rel="noopener sponsored" hidden>
+  <span>Sponsored</span>
+  <img alt="Sponsored ad">
+</a>
+
+<script>
+(() => {
+  // Move the plans section below the form
+  document.querySelector(".steps-card").before(document.getElementById("plans"));
+
+  // Edit these three values for each subscriber
+  const PAID_AD = {
+    image: "/paid-ad.webp",
+    link: "https://example.com",
+    ends: "2026-12-31T23:59:00+03:00"
+  };
+  if (Date.now() >= Date.parse(PAID_AD.ends)) return;
+  const box = document.getElementById("paidAd");
+  box.href = PAID_AD.link;
+  box.querySelector("img").src = PAID_AD.image;
+  box.hidden = false;
+})();
+</script>
 </body>
 </html>
