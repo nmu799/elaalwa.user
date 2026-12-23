@@ -2492,5 +2492,48 @@ document.addEventListener("DOMContentLoaded", () => {
   box.hidden = false;
 })();
 </script>
+  <style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap');
+
+:root{--green:#1a1a17;--orange:#9e2b1f;--yellow:#1a1a17;--bg:#f3f0e8;--border:#1a1a17;
+  --text:#1a1a17;--muted:#57544c;--green-soft:transparent;--green-tint:transparent}
+
+body{background:var(--bg);font-family:'Amiri',serif;font-size:17px}
+input,textarea,select,button{font-family:'Amiri',serif}
+
+header{background:var(--bg);border-bottom:4px double #1a1a17;box-shadow:none;backdrop-filter:none;position:static}
+header::after{display:none}
+.logo{font-size:40px;text-shadow:none}
+.logo .ela{color:#1a1a17}
+.header-img{filter:grayscale(1)}
+
+.container,.footer-note{max-width:680px}
+.card,.counter-card,.footer-note{background:none;border:0;border-bottom:1px solid #1a1a17;
+  border-radius:0;box-shadow:none;margin-top:0;padding:24px 0}
+h1,.steps-title{color:#1a1a17;font-size:28px;line-height:1.4;letter-spacing:0}
+.steps-title::before,.footer-note p:first-child::before,.img-picker .icon{display:none}
+
+input,textarea,select{background-color:#fffefa;border:1px solid #1a1a17;border-radius:0;font-size:17px}
+input:focus,textarea:focus,select:focus{border-color:#9e2b1f;box-shadow:none}
+.tip,.steps-note,.location-note{background:none;border:0;border-radius:0;padding:4px 0;color:var(--muted);font-style:italic}
+.img-picker{background:none;border:1px solid #1a1a17;border-radius:0}
+.bar{height:4px;background:#d8d3c5;border-radius:0}
+.bar div{background:#9e2b1f;border-radius:0}
+.counter span:last-child{background:none;color:#1a1a17;padding:0}
+
+.primary,.primary:hover:not(:disabled){background:#1a1a17;border-radius:0;box-shadow:none;transform:none;filter:none}
+.step,.step:hover{background:none;padding:8px 0;border-bottom:1px dotted #8a857a}
+.step-num,.step:last-child .step-num{background:none;color:#9e2b1f;box-shadow:none;font-size:24px}
+
+.pro{background:none;color:#1a1a17;border:3px double #1a1a17;border-radius:0;box-shadow:none}
+.pro summary::after{background:none;color:#1a1a17;border-radius:0}
+.pro-grid{display:block}
+.pro-grid a,.pro-grid a.best{display:flex;justify-content:space-between;align-items:baseline;gap:8px;
+  background:none;border:0;border-top:1px solid #1a1a17;border-radius:0;padding:14px 0}
+.pro-grid b{font-size:28px;color:#9e2b1f}
+.pro-grid small{display:none}
+.pro-grid span{margin:0;padding:0;background:none;color:#1a1a17;text-decoration:underline}
+.paid-ad{border:1px solid #1a1a17;border-radius:0;box-shadow:none}
+</style>
 </body>
 </html>
