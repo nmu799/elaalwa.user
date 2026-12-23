@@ -2475,7 +2475,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const PAID_AD = {
     image: "/paid-ad.webp",
     link: "https://example.com",
-    ends: "2026-12-31T23:59:00+03:00"
+    ends: "2026-01-01T00:00:00+03:00"
   };
   if (Date.now() >= Date.parse(PAID_AD.ends)) return;
   const box = document.getElementById("paidAd");
